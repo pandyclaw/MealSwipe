@@ -130,7 +130,31 @@ struct SettingsView: View {
                     .listRowBackground(Color(hex: 0x1A1A1A))
                 }
 
-                // About
+
+                // Allergy disclaimer
+                Section {
+                    HStack(alignment: .top, spacing: 10) {
+                        Image(systemName: "exclamationmark.triangle.fill")
+                            .foregroundStyle(Color(hex: 0xFFB347))
+                            .font(.subheadline)
+                            .padding(.top, 1)
+                        VStack(alignment: .leading, spacing: 4) {
+                            Text("Allergy & Dietary Notice")
+                                .font(.subheadline)
+                                .fontWeight(.semibold)
+                                .foregroundStyle(.white)
+                            Text("Dietary tags are provided for guidance only. Always review the full ingredient list before preparing any recipe. MealSwipe is not responsible for adverse reactions. Users are solely responsible for determining whether a recipe is suitable for their dietary needs, restrictions, or allergies.")
+                                .font(.caption)
+                                .foregroundStyle(Color(hex: 0x888888))
+                                .lineSpacing(3)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                    }
+                    .padding(.vertical, 4)
+                    .listRowBackground(Color(hex: 0x1A1A1A))
+                }
+
+                                // About
                 Section {
                     HStack {
                         Spacer()

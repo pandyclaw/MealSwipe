@@ -72045,7 +72045,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "a3ded0e1-1a34-4e67-a7f7-e4ebc0a10612",
@@ -72126,7 +72130,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "5f3ae167-e403-47f2-b2ec-8687f5e48bff",
@@ -72207,7 +72215,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "65157b12-ca5e-4552-8de5-f853d28abbdc",
@@ -72289,7 +72302,10 @@
     "trending": false,
     "isNew": true,
     "rating": 4.6,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "nut-free"
+    ]
   },
   {
     "id": "40df0d3a-8f61-4ca5-9d56-9444d6ffef65",
@@ -72371,7 +72387,14 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "gluten-free",
+      "halal",
+      "low-carb",
+      "nut-free"
+    ]
   },
   {
     "id": "aa8186fe-6f83-418b-b76c-e423a6867a8a",
@@ -72537,7 +72560,10 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "5a384518-552a-4bd5-aaab-71bd710c399a",
@@ -72619,7 +72645,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.5,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "b127ae81-d8eb-4ecb-ab93-79158ba21058",
@@ -72869,7 +72900,13 @@
     "trending": false,
     "isNew": true,
     "rating": 4.6,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "gluten-free",
+      "halal",
+      "low-carb",
+      "nut-free"
+    ]
   },
   {
     "id": "2a645704-7236-406d-a962-79df246cb818",
@@ -72951,7 +72988,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "71db8f32-0650-44d0-9229-f9d6a9f4ffe5",
@@ -73538,7 +73579,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.4,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "58abec74-8002-43b3-ba8c-392ef1899fc2",
@@ -74293,7 +74338,10 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "7dabe661-0fb2-4639-99c2-af33576a7935",
@@ -75050,7 +75098,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.6,
-    "dietaryTags": []
+    "dietaryTags": [
+      "halal",
+      "low-carb",
+      "nut-free",
+      "vegetarian"
+    ]
   },
   {
     "id": "f5e975c4-213f-4eb0-bdbc-4f8ebd037a92",
@@ -75132,7 +75185,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "gluten-free",
+      "halal",
+      "low-carb",
+      "nut-free"
+    ]
   },
   {
     "id": "f4921101-d570-4dd8-bcc9-3244b2b37e46",
@@ -75298,7 +75356,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.5,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "gluten-free",
+      "halal"
+    ]
   },
   {
     "id": "87352299-2763-42c8-924f-76d44f5fe5e0",
@@ -75380,7 +75442,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.6,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "gluten-free",
+      "halal"
+    ]
   },
   {
     "id": "4b6c751e-7038-415d-a82f-df8582c4d65d",
@@ -75547,7 +75614,13 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "gluten-free",
+      "halal",
+      "low-carb"
+    ]
   },
   {
     "id": "7715f9c4-b606-4c95-ad9c-aa517445c7d8",
@@ -75629,7 +75702,9 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "halal"
+    ]
   },
   {
     "id": "7997c9de-1482-4ec5-83a4-58ea385947ad",
@@ -75711,7 +75786,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "3f1275d5-28e9-4e16-98c8-a2ec15f86226",
@@ -75793,7 +75873,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "545aad24-81e6-42d9-9624-1aff6c0692dc",
@@ -76043,7 +76128,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.6,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "halal",
+      "low-carb",
+      "nut-free"
+    ]
   },
   {
     "id": "3602366d-668b-4b96-861b-8fe0a443516b",
@@ -76125,7 +76215,13 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "gluten-free",
+      "halal",
+      "low-carb",
+      "nut-free"
+    ]
   },
   {
     "id": "27a0f030-4070-4141-839c-fcf7fb028df6",
@@ -76631,7 +76727,13 @@
     "trending": false,
     "isNew": true,
     "rating": 4.5,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "gluten-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "50933803-b41e-4842-8e3d-cd7062570f7f",
@@ -76797,7 +76899,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "gluten-free",
+      "halal",
+      "low-carb"
+    ]
   },
   {
     "id": "c1d302f4-afbd-4c74-9394-99db135d31db",
@@ -76963,7 +77070,13 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "gluten-free",
+      "halal",
+      "low-carb",
+      "nut-free"
+    ]
   },
   {
     "id": "e0c23af8-f241-4158-91e1-75e3b0f67c3b",
@@ -78575,7 +78688,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "gluten-free",
+      "halal",
+      "low-carb"
+    ]
   },
   {
     "id": "b79b91d9-25c4-43ca-acfb-c1ff414599ba",
@@ -78741,7 +78859,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.6,
-    "dietaryTags": []
+    "dietaryTags": [
+      "halal",
+      "low-carb",
+      "nut-free"
+    ]
   },
   {
     "id": "0d5c9074-221f-41f3-a03c-1dc0994db756",
@@ -78991,7 +79113,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "gluten-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "4ec9ac94-4a53-4203-a476-63eda178c1c9",
@@ -79073,7 +79200,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "556ba112-25a5-422b-93e9-68522091fb84",
@@ -79407,7 +79538,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "3ae34eab-03f9-432c-847e-809cf868a98e",
@@ -79489,7 +79625,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "gluten-free",
+      "halal",
+      "low-carb"
+    ]
   },
   {
     "id": "d8df9d87-24c7-4e4c-88aa-dbe59eb1be3a",
@@ -79655,7 +79796,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "gluten-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "e5f546af-9106-4ec8-8816-b6a24c824207",
@@ -80327,7 +80472,10 @@
     "trending": false,
     "isNew": true,
     "rating": 4.6,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "halal"
+    ]
   },
   {
     "id": "da637dc0-b9f4-460b-a82e-ee2ae8aaf309",
@@ -80409,7 +80557,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.7,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "f4e42d84-dc89-4a12-b1ae-896200555c03",
@@ -80828,7 +80980,12 @@
     "trending": false,
     "isNew": true,
     "rating": 4.4,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "gluten-free",
+      "nut-free"
+    ]
   },
   {
     "id": "761062a4-60f3-451f-8796-263f95f350a4",
@@ -81648,7 +81805,13 @@
     "trending": false,
     "isNew": true,
     "rating": 4.6,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "gluten-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "857aacb2-3756-4c15-968e-1c7727eacb04",
@@ -82068,7 +82231,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.5,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "bc34575a-d181-4ec1-85c8-0966d26b3933",
@@ -82476,7 +82643,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.4,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "halal",
+      "nut-free"
+    ]
   },
   {
     "id": "recipe_d3fee4f325f8",
@@ -82556,7 +82727,11 @@
     "trending": false,
     "isNew": true,
     "rating": 4.5,
-    "dietaryTags": []
+    "dietaryTags": [
+      "dairy-free",
+      "egg-free",
+      "nut-free"
+    ]
   },
   {
     "id": "recipe_74150713ba98",
@@ -82636,6 +82811,10 @@
     "trending": false,
     "isNew": true,
     "rating": 4.8,
-    "dietaryTags": []
+    "dietaryTags": [
+      "egg-free",
+      "halal",
+      "nut-free"
+    ]
   }
 ]

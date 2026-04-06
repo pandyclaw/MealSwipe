@@ -136,7 +136,52 @@ struct RecipeDetailView: View {
                             }
                         }
 
-                        // 11. Start Cooking button
+
+                        // Dietary tags
+                        if !recipe.dietaryTags.isEmpty {
+                            Divider().overlay(Color(hex: 0x333333))
+
+                            Text("Dietary Info")
+                                .font(.title3)
+                                .bold()
+                                .foregroundStyle(.white)
+
+                            FlowLayout(spacing: 8) {
+                                ForEach(recipe.dietaryTags, id: \.self) { tag in
+                                    Text(tag)
+                                        .font(.caption)
+                                        .fontWeight(.medium)
+                                        .padding(.horizontal, 10)
+                                        .padding(.vertical, 5)
+                                        .background(Capsule().fill(Color.green.opacity(0.15)))
+                                        .foregroundStyle(Color.green.opacity(0.9))
+                                }
+                            }
+                        }
+
+                        // Allergy disclaimer
+                        HStack(alignment: .top, spacing: 8) {
+                            Image(systemName: "exclamationmark.triangle.fill")
+                                .font(.caption)
+                                .foregroundStyle(Color(hex: 0xFFB347))
+                                .padding(.top, 1)
+                            Text("Dietary tags are for guidance only. Always review the full ingredient list. You are solely responsible for determining whether this recipe is safe for your dietary needs or allergies.")
+                                .font(.caption)
+                                .foregroundStyle(.white.opacity(0.5))
+                                .lineSpacing(3)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
+                        .padding(12)
+                        .background(
+                            RoundedRectangle(cornerRadius: 10)
+                                .fill(Color(hex: 0x1A1A1A))
+                                .overlay(
+                                    RoundedRectangle(cornerRadius: 10)
+                                        .strokeBorder(Color(hex: 0xFFB347).opacity(0.3), lineWidth: 1)
+                                )
+                        )
+
+                                                // 11. Start Cooking button
                         Button {
                             Haptics.medium()
                             showCookingMode = true
@@ -243,5 +288,48 @@ struct IngredientRow: View {
             .strikethrough(isChecked)
             .padding(.vertical, 6)
         }
+    }
+}
+
+// MARK: - FlowLayout (wrapping tag row)
+
+struct FlowLayout: Layout {
+    var spacing: CGFloat = 8
+
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let rows = computeRows(proposal: proposal, subviews: subviews)
+        let height = rows.map { $0.map { $0.sizeThatFits(.unspecified).height }.max() ?? 0 }.reduce(0) { $0 + $1 + spacing } - spacing
+        return CGSize(width: proposal.width ?? 0, height: max(height, 0))
+    }
+
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        let rows = computeRows(proposal: ProposedViewSize(width: bounds.width, height: nil), subviews: subviews)
+        var y = bounds.minY
+        for row in rows {
+            var x = bounds.minX
+            let rowHeight = row.map { $0.sizeThatFits(.unspecified).height }.max() ?? 0
+            for subview in row {
+                let size = subview.sizeThatFits(.unspecified)
+                subview.place(at: CGPoint(x: x, y: y), proposal: ProposedViewSize(size))
+                x += size.width + spacing
+            }
+            y += rowHeight + spacing
+        }
+    }
+
+    private func computeRows(proposal: ProposedViewSize, subviews: Subviews) -> [[LayoutSubview]] {
+        var rows: [[LayoutSubview]] = [[]]
+        var currentX: CGFloat = 0
+        let maxWidth = proposal.width ?? .infinity
+        for subview in subviews {
+            let size = subview.sizeThatFits(.unspecified)
+            if currentX + size.width > maxWidth && !rows.last!.isEmpty {
+                rows.append([])
+                currentX = 0
+            }
+            rows[rows.count - 1].append(subview)
+            currentX += size.width + spacing
+        }
+        return rows
     }
 }
