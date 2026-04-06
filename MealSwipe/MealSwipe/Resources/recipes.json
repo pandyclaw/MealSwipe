@@ -168,7 +168,7 @@
         "name": "garlic"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "fresh basil leaves"
       },
@@ -240,7 +240,7 @@
         "name": "fresh sage"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "dry white wine"
       },
@@ -377,7 +377,7 @@
         "name": "mozzarella, cubed"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "meat rag\u00f9"
       },
@@ -518,7 +518,7 @@
         "name": "cucumber, sliced"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "red wine vinegar"
       },
@@ -660,7 +660,7 @@
         "name": "garlic"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fresh basil, torn"
       },
@@ -732,7 +732,7 @@
         "name": "garlic, sliced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "dry white wine"
       },
@@ -946,7 +946,7 @@
         "name": "olive oil"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fresh mint and parsley, chopped"
       }
@@ -1161,7 +1161,7 @@
         "name": "Pecorino Romano, grated"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "red chili flakes"
       }
@@ -1230,7 +1230,7 @@
         "name": "Parmigiano-Reggiano, grated"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "olive oil for frying"
       }
@@ -1497,7 +1497,7 @@
         "name": "mixed seasonal vegetables, diced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "ditalini pasta"
       },
@@ -1574,7 +1574,7 @@
         "name": "pine nuts and raisins"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "red wine"
       },
@@ -1785,7 +1785,7 @@
         "name": "saffron threads"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "dry white wine"
       },
@@ -1856,12 +1856,12 @@
         "name": "extra virgin olive oil"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "red chili flakes"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fresh parsley, chopped"
       }
@@ -1996,7 +1996,7 @@
         "name": "lemon, juiced and zested"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "chicken broth"
       },
@@ -2560,7 +2560,7 @@
         "name": "Japanese mayonnaise"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "katsuobushi bonito flakes"
       }
@@ -2839,7 +2839,7 @@
         "name": "fresh ginger, grated"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "potato starch or cornstarch"
       }
@@ -3042,7 +3042,7 @@
         "name": "dashi-based udon broth"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "tempura batter mix"
       },
@@ -3605,7 +3605,7 @@
         "name": "ice cream of choice, scooped and frozen"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "cornstarch for dusting"
       }
@@ -4588,7 +4588,7 @@
         "name": "queso fresco or cotija, crumbled"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "Mexican crema or sour cream"
       }
@@ -4712,7 +4712,7 @@
         "name": "tlayuda corn tortillas"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "black bean paste"
       },
@@ -5073,7 +5073,7 @@
         "name": "cream cheese"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "pomegranate seeds"
       }
@@ -5132,12 +5132,12 @@
         "name": "fresh lime juice"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "white onion, finely diced"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fresh cilantro, chopped"
       },
@@ -5216,7 +5216,7 @@
         "name": "queso fresco, crumbled"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "Mexican crema"
       }
@@ -5766,7 +5766,7 @@
         "name": "roma tomatoes, chopped"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "green olives, pitted"
       },
@@ -5920,7 +5920,7 @@
         "name": "shredded cabbage"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "Mexican crema"
       }
@@ -5990,7 +5990,7 @@
         "name": "vegetable oil"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "Mexican crema"
       }
@@ -6045,7 +6045,7 @@
         "name": "masa harina, prepared"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "black bean paste"
       },
@@ -6274,7 +6274,7 @@
         "name": "Oaxacan or Monterey Jack cheese"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "white onion and cilantro, diced"
       }
@@ -6338,7 +6338,7 @@
         "name": "shredded chicken or panela cheese"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "chicken broth"
       },
@@ -6483,7 +6483,7 @@
         "name": "vegetable oil"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "frozen peas and diced carrots"
       }
@@ -6819,7 +6819,7 @@
         "name": "chicken breast, diced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "roasted peanuts"
       },
@@ -7520,7 +7520,7 @@
         "name": "pork loin, cubed"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "pineapple chunks"
       },
@@ -9294,7 +9294,7 @@
         "name": "yogurt"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "fried crispy onions"
       }
@@ -9570,7 +9570,7 @@
         "name": "potatoes, boiled and diced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "peas"
       },
@@ -9712,7 +9712,7 @@
         "name": "potatoes, boiled and mashed"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "sprouted moong beans"
       },
@@ -10212,7 +10212,7 @@
         "name": "all-purpose flour"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "yogurt"
       },
@@ -10355,7 +10355,7 @@
         "name": "puffed rice (murmura)"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "sev crispy noodles"
       },
@@ -10722,7 +10722,7 @@
         "name": "ginger-garlic paste"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fresh cilantro and mint, chopped"
       },
@@ -10784,7 +10784,7 @@
         "name": "basmati rice"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "moong dal (split yellow lentils)"
       },
@@ -10997,12 +10997,12 @@
         "name": "beef or mutton, cubed"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "broken wheat (daliya)"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "mixed lentils"
       },
@@ -11081,7 +11081,7 @@
         "name": "sugar or honey"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "cardamom powder"
       }
@@ -11429,7 +11429,7 @@
         "name": "whole milk"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "cold butter"
       },
@@ -11976,7 +11976,7 @@
     "description": "Louisiana's soul \u2014 a dark roux stew of chicken, andouille, and shrimp with okra and file powder over rice.",
     "ingredients": [
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "flour and butter (for dark roux)"
       },
@@ -12338,7 +12338,7 @@
         "name": "Kansas City BBQ sauce"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "apple juice for spritzing"
       },
@@ -12484,7 +12484,7 @@
         "name": "thick bacon"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "chicken broth"
       }
@@ -12689,7 +12689,7 @@
         "name": "egg"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "breadcrumbs"
       },
@@ -12752,7 +12752,7 @@
         "name": "yellow cornmeal"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "buttermilk"
       },
@@ -13107,12 +13107,12 @@
         "name": "eggs"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "ketchup"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "breadcrumbs soaked in milk"
       }
@@ -13169,7 +13169,7 @@
         "name": "rolls"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "cornmeal"
       },
@@ -13378,7 +13378,7 @@
         "name": "Swiss cheese"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "sauerkraut, drained"
       },
@@ -13738,7 +13738,7 @@
         "name": "toasted rice powder"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fresh mint and cilantro"
       }
@@ -14088,7 +14088,7 @@
         "name": "Ataulfo or fresh mangoes"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "salt"
       }
@@ -14220,7 +14220,7 @@
         "name": "yellow curry paste"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "peanut butter"
       },
@@ -15065,7 +15065,7 @@
         "name": "rice flour"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "shredded coconut"
       },
@@ -15426,7 +15426,7 @@
         "name": "toasted rice powder"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "fresh mint and cilantro"
       }
@@ -16345,7 +16345,7 @@
         "name": "allspice, cumin, and cinnamon"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fresh parsley, minced"
       },
@@ -16406,7 +16406,7 @@
         "name": "flat-leaf parsley, finely chopped"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fine bulgur wheat"
       },
@@ -16494,7 +16494,7 @@
         "name": "dried oregano"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "white wine"
       }
@@ -16910,7 +16910,7 @@
         "name": "pine nuts"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "fresh dill and mint"
       },
@@ -17907,7 +17907,7 @@
         "name": "extra virgin olive oil"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "cherry tomatoes and cucumber to serve"
       }
@@ -19153,12 +19153,12 @@
         "name": "scallions (Korean large variety)"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "rice flour"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "all-purpose flour"
       },
@@ -19295,7 +19295,7 @@
         "name": "kabocha or butternut squash"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "sweet rice flour (chapssal)"
       },
@@ -19310,7 +19310,7 @@
         "name": "honey or sugar"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "salt"
       }
@@ -19796,7 +19796,7 @@
         "name": "eggs, beaten"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "all-purpose flour"
       },
@@ -19860,7 +19860,7 @@
         "name": "milk ice or shaved ice"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "sweetened red bean (pat)"
       },
@@ -19875,7 +19875,7 @@
         "name": "condensed milk"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "fresh fruit: strawberry, mango, peach"
       }
@@ -20274,31 +20274,31 @@
     "ingredients": [
       {
         "id": "i_df43db",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1.5kg chicken pieces"
       },
       {
         "id": "i_10e691",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "750ml red Burgundy wine"
       },
       {
         "id": "i_b1a224",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "200g lardons"
       },
       {
         "id": "i_525277",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "250g button mushrooms"
       },
       {
         "id": "i_819075",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g pearl onions"
       }
@@ -20351,31 +20351,31 @@
     "ingredients": [
       {
         "id": "i_3f82e0",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1kg mixed fish and shellfish"
       },
       {
         "id": "i_cf8550",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "400g canned tomatoes"
       },
       {
         "id": "i_8e6308",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "fennel",
         "name": "bulb sliced"
       },
       {
         "id": "i_670279",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "saffron threads"
       },
       {
         "id": "i_ec96b2",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "rouille and baguette to serve"
       }
@@ -20429,31 +20429,31 @@
     "ingredients": [
       {
         "id": "i_d078a2",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "eggplant",
         "name": "diced"
       },
       {
         "id": "i_6e6018",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "zucchini",
         "name": "sliced"
       },
       {
         "id": "i_8a45e3",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "red",
         "name": "bell pepper diced"
       },
       {
         "id": "i_f8f56f",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "400g tomatoes chopped"
       },
       {
         "id": "i_7b6cdc",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "herbes de Provence"
       }
@@ -20509,31 +20509,31 @@
     "ingredients": [
       {
         "id": "i_2ce2d8",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "500g white beans soaked"
       },
       {
         "id": "i_1a3e3d",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "duck",
         "name": "confit legs"
       },
       {
         "id": "i_c0b6e9",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "300g Toulouse sausage"
       },
       {
         "id": "i_79713f",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g pork belly"
       },
       {
         "id": "i_d77040",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "breadcrumbs for topping"
       }
@@ -20584,31 +20584,31 @@
     "ingredients": [
       {
         "id": "i_64e92a",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "slices",
         "name": "brioche or pain de mie"
       },
       {
         "id": "i_f396a7",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "150g sliced jambon"
       },
       {
         "id": "i_8a80d3",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100g Gruy\u00e8re grated"
       },
       {
         "id": "i_ad52cf",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "30g butter"
       },
       {
         "id": "i_54b385",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200ml b\u00e9chamel sauce"
       }
@@ -20660,31 +20660,31 @@
     "ingredients": [
       {
         "id": "i_30501d",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1kg yellow onions thinly sliced"
       },
       {
         "id": "i_2adae6",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "50g butter"
       },
       {
         "id": "i_beeeb6",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200ml dry white wine"
       },
       {
         "id": "i_3358f5",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1L beef stock"
       },
       {
         "id": "i_2b9989",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100g Gruy\u00e8re grated"
       }
@@ -20736,31 +20736,31 @@
     "ingredients": [
       {
         "id": "i_e35cf8",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1.2kg beef chuck cut in cubes"
       },
       {
         "id": "i_ccd694",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "750ml Burgundy wine"
       },
       {
         "id": "i_ad223c",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "200g lardons"
       },
       {
         "id": "i_1937f1",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "300g mushrooms"
       },
       {
         "id": "i_0f4047",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g pearl onions"
       }
@@ -20813,31 +20813,31 @@
     "ingredients": [
       {
         "id": "i_3d3d07",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "shortcrust",
         "name": "pastry shell"
       },
       {
         "id": "i_eee276",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g smoked lardons"
       },
       {
         "id": "i_3f6e4f",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "150g Gruy\u00e8re grated"
       },
       {
         "id": "i_327930",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "4 eggs"
       },
       {
         "id": "i_9c8e3a",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "300ml cr\u00e8me fra\u00eeche"
       }
@@ -20889,31 +20889,31 @@
     "ingredients": [
       {
         "id": "i_3b0e7c",
-        "amount": 8.0,
+        "amount": "8",
         "unit": "thin",
         "name": "cr\u00eapes"
       },
       {
         "id": "i_524ea7",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "100g butter"
       },
       {
         "id": "i_8864c4",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "100g sugar"
       },
       {
         "id": "i_0c0204",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "juice of 3 oranges"
       },
       {
         "id": "i_fd3b34",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "60ml Grand Marnier"
       }
@@ -20966,31 +20966,31 @@
     "ingredients": [
       {
         "id": "i_50a436",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "leeks",
         "name": "white parts"
       },
       {
         "id": "i_8de467",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "500g potatoes peeled and diced"
       },
       {
         "id": "i_d84dca",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1L chicken stock"
       },
       {
         "id": "i_c775d5",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200ml heavy cream"
       },
       {
         "id": "i_95746f",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "chives to garnish"
       }
@@ -21042,31 +21042,31 @@
     "ingredients": [
       {
         "id": "i_bc2040",
-        "amount": 6.0,
+        "amount": "6",
         "unit": "Golden",
         "name": "Delicious apples"
       },
       {
         "id": "i_392663",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "150g butter"
       },
       {
         "id": "i_cca253",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "150g caster sugar"
       },
       {
         "id": "i_3453aa",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "sheet",
         "name": "puff pastry"
       },
       {
         "id": "i_636d79",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "cr\u00e8me fra\u00eeche to serve"
       }
@@ -21118,31 +21118,31 @@
     "ingredients": [
       {
         "id": "i_f54956",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g sashimi-grade tuna or canned"
       },
       {
         "id": "i_dd8e10",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g green beans blanched"
       },
       {
         "id": "i_14287a",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "eggs",
         "name": "hard-boiled"
       },
       {
         "id": "i_eb8961",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100g ni\u00e7oise olives"
       },
       {
         "id": "i_dd8648",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "Dijon vinaigrette"
       }
@@ -21195,31 +21195,31 @@
     "ingredients": [
       {
         "id": "i_c7d005",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "duck",
         "name": "breasts magrets"
       },
       {
         "id": "i_e4ab1c",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g fresh cherries"
       },
       {
         "id": "i_6538cb",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "150ml red wine"
       },
       {
         "id": "i_0d068e",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "30g honey"
       },
       {
         "id": "i_3e2969",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "thyme sprigs"
       }
@@ -21274,31 +21274,31 @@
     "ingredients": [
       {
         "id": "i_e377ba",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "500ml heavy cream"
       },
       {
         "id": "i_10ec73",
-        "amount": 6.0,
+        "amount": "6",
         "unit": "egg",
         "name": "yolks"
       },
       {
         "id": "i_b2d87d",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100g caster sugar plus extra"
       },
       {
         "id": "i_4cff94",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "vanilla",
         "name": "pod"
       },
       {
         "id": "i_cc41cf",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "pinch of salt"
       }
@@ -21351,31 +21351,31 @@
     "ingredients": [
       {
         "id": "i_d5d8ec",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1.5kg beef brisket and short ribs"
       },
       {
         "id": "i_4d0862",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "marrow",
         "name": "bones"
       },
       {
         "id": "i_98bba9",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "6 carrots"
       },
       {
         "id": "i_c0c37d",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "4 turnips"
       },
       {
         "id": "i_eadd07",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "bouquet",
         "name": "garni"
       }
@@ -21429,31 +21429,31 @@
     "ingredients": [
       {
         "id": "i_e581e3",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "Dover",
         "name": "sole fillets"
       },
       {
         "id": "i_b3ab29",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "50g butter"
       },
       {
         "id": "i_bd04db",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "tbsp",
         "name": "flour"
       },
       {
         "id": "i_2de817",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "juice of 1 lemon"
       },
       {
         "id": "i_f5de02",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "flat-leaf parsley chopped"
       }
@@ -21505,31 +21505,31 @@
     "ingredients": [
       {
         "id": "i_67dc59",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1kg waxy potatoes thinly sliced"
       },
       {
         "id": "i_e8d3f9",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "500ml heavy cream"
       },
       {
         "id": "i_edd4e5",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "garlic",
         "name": "cloves"
       },
       {
         "id": "i_39ec95",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "nutmeg freshly grated"
       },
       {
         "id": "i_28c44c",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "50g Gruy\u00e8re grated"
       }
@@ -21582,31 +21582,31 @@
     "ingredients": [
       {
         "id": "i_ad9117",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1.5kg whole chicken"
       },
       {
         "id": "i_486e24",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "80g butter softened"
       },
       {
         "id": "i_1e1fb1",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "lemon",
         "name": "halved"
       },
       {
         "id": "i_43626b",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "fresh thyme and rosemary"
       },
       {
         "id": "i_19f339",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "head",
         "name": "garlic halved"
       }
@@ -21659,31 +21659,31 @@
     "ingredients": [
       {
         "id": "i_de4120",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "entrec\u00f4te",
         "name": "steaks"
       },
       {
         "id": "i_6674c5",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "50g herb butter"
       },
       {
         "id": "i_e29ab0",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "large",
         "name": "potatoes for frites"
       },
       {
         "id": "i_2bde76",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "shallot",
         "name": "minced"
       },
       {
         "id": "i_790fb0",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "fresh parsley"
       }
@@ -21736,31 +21736,31 @@
     "ingredients": [
       {
         "id": "i_c1f359",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "2kg fresh mussels cleaned"
       },
       {
         "id": "i_8ed372",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "shallots",
         "name": "finely chopped"
       },
       {
         "id": "i_239043",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "250ml dry white wine"
       },
       {
         "id": "i_dd1875",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100ml cr\u00e8me fra\u00eeche"
       },
       {
         "id": "i_e1f75f",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "flat-leaf parsley chopped"
       }
@@ -21813,31 +21813,31 @@
     "ingredients": [
       {
         "id": "i_48f6d9",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "250g bread dough or pizza dough"
       },
       {
         "id": "i_023a87",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g fromage blanc or cr\u00e8me fra\u00eeche"
       },
       {
         "id": "i_8536d7",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g lardons or smoked bacon"
       },
       {
         "id": "i_b01475",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "onions",
         "name": "thinly sliced"
       },
       {
         "id": "i_ed8e44",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "nutmeg to taste"
       }
@@ -21888,31 +21888,31 @@
     "ingredients": [
       {
         "id": "i_39a3f3",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "500g salt cod soaked 24 hrs"
       },
       {
         "id": "i_014b28",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200ml olive oil"
       },
       {
         "id": "i_d0134c",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "150ml warm milk"
       },
       {
         "id": "i_07771b",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "garlic",
         "name": "cloves"
       },
       {
         "id": "i_eddeaa",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "toasted bread to serve"
       }
@@ -21963,31 +21963,31 @@
     "ingredients": [
       {
         "id": "i_04da50",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1.2kg veal shoulder cubed"
       },
       {
         "id": "i_674639",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g pearl onions"
       },
       {
         "id": "i_95bf7e",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g button mushrooms"
       },
       {
         "id": "i_93fb3e",
-        "amount": 3.0,
+        "amount": "3",
         "unit": "egg",
         "name": "yolks"
       },
       {
         "id": "i_26bd62",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200ml heavy cream"
       }
@@ -22040,31 +22040,31 @@
     "ingredients": [
       {
         "id": "i_cf3acf",
-        "amount": 12.0,
+        "amount": "12",
         "unit": "choux",
         "name": "pastry puffs"
       },
       {
         "id": "i_decab3",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "500ml vanilla ice cream"
       },
       {
         "id": "i_6fda2c",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "150g dark chocolate"
       },
       {
         "id": "i_325d41",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100ml heavy cream"
       },
       {
         "id": "i_1e06e4",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "icing sugar to dust"
       }
@@ -22117,31 +22117,31 @@
     "ingredients": [
       {
         "id": "i_cb4c6d",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1kg lamb shoulder cubed"
       },
       {
         "id": "i_930443",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g baby turnips"
       },
       {
         "id": "i_f54270",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g fresh peas"
       },
       {
         "id": "i_02bd0a",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "300g baby carrots"
       },
       {
         "id": "i_b7b5f6",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "bouquet",
         "name": "garni"
       }
@@ -22195,31 +22195,31 @@
     "ingredients": [
       {
         "id": "i_aa525d",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "head",
         "name": "fris\u00e9e lettuce torn"
       },
       {
         "id": "i_ee28bd",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "200g lardons"
       },
       {
         "id": "i_5af96a",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "4 eggs"
       },
       {
         "id": "i_9e8bae",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "tbsp",
         "name": "Dijon mustard"
       },
       {
         "id": "i_61d4ac",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "red wine vinegar"
       }
@@ -22271,31 +22271,31 @@
     "ingredients": [
       {
         "id": "i_b695d2",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "duck",
         "name": "legs"
       },
       {
         "id": "i_c0ef55",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "30g coarse salt"
       },
       {
         "id": "i_a6d7df",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "garlic",
         "name": "cloves"
       },
       {
         "id": "i_0c720a",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "fresh thyme"
       },
       {
         "id": "i_178cef",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "duck fat for confiting"
       }
@@ -22349,31 +22349,31 @@
     "ingredients": [
       {
         "id": "i_21adfe",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "300g flour"
       },
       {
         "id": "i_8c6685",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "200g butter softened"
       },
       {
         "id": "i_7364a1",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "200g sugar"
       },
       {
         "id": "i_267081",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "3 eggs"
       },
       {
         "id": "i_abb9e6",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "300ml cr\u00e8me p\u00e2tissi\u00e8re or cherry jam"
       }
@@ -22424,31 +22424,31 @@
     "ingredients": [
       {
         "id": "i_ec151b",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "4 eggs"
       },
       {
         "id": "i_5413f3",
-        "amount": 2.0,
+        "amount": "2",
         "unit": "red",
         "name": "and green peppers sliced"
       },
       {
         "id": "i_34f835",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "300g tomatoes chopped"
       },
       {
         "id": "i_013e74",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100g Bayonne ham sliced"
       },
       {
         "id": "i_a27c9a",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "piment d'Espelette"
       }
@@ -22500,31 +22500,31 @@
     "ingredients": [
       {
         "id": "i_2b6caf",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "40g butter plus extra"
       },
       {
         "id": "i_506127",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "40g flour"
       },
       {
         "id": "i_4f2410",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "300ml milk"
       },
       {
         "id": "i_e9c2e3",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "eggs",
         "name": "separated"
       },
       {
         "id": "i_22ca10",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100g Gruy\u00e8re grated"
       }
@@ -22576,31 +22576,31 @@
     "ingredients": [
       {
         "id": "i_e50ced",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1.2kg beef chuck cubed"
       },
       {
         "id": "i_dc9f00",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "500ml C\u00f4tes du Rh\u00f4ne wine"
       },
       {
         "id": "i_24237f",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "150g Ni\u00e7oise olives"
       },
       {
         "id": "i_0c6233",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "orange",
         "name": "zest strip"
       },
       {
         "id": "i_8eba2d",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "herbes de Provence"
       }
@@ -22653,31 +22653,31 @@
     "ingredients": [
       {
         "id": "i_1d074b",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "250g bread dough"
       },
       {
         "id": "i_b84f41",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "1kg yellow onions thinly sliced"
       },
       {
         "id": "i_fd2177",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "50g anchovy fillets"
       },
       {
         "id": "i_2d2665",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100g Ni\u00e7oise black olives"
       },
       {
         "id": "i_9d91d6",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "herbes de Provence"
       }
@@ -22729,31 +22729,31 @@
     "ingredients": [
       {
         "id": "i_8cc9f1",
-        "amount": 4.0,
+        "amount": "4",
         "unit": "egg",
         "name": "whites"
       },
       {
         "id": "i_708e48",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "100g caster sugar"
       },
       {
         "id": "i_f6b1ff",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "cup",
         "name": "500ml cr\u00e8me anglaise"
       },
       {
         "id": "i_b0e8c7",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "caramel sauce"
       },
       {
         "id": "i_04b779",
-        "amount": 1.0,
+        "amount": "1",
         "unit": "piece",
         "name": "crushed praline"
       }
@@ -33881,7 +33881,7 @@
       },
       {
         "id": "i2_48e71",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "head",
         "name": "green cabbage, chopped"
       },
@@ -34331,7 +34331,7 @@
       },
       {
         "id": "i2_08a97",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "salt"
       },
@@ -34973,13 +34973,13 @@
       },
       {
         "id": "i3_87686",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "salt"
       },
       {
         "id": "i4_f9cb2",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground cardamom"
       }
@@ -35245,7 +35245,7 @@
       },
       {
         "id": "i6_2d5f2",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "ground turmeric"
       },
@@ -35334,7 +35334,7 @@
       },
       {
         "id": "i5_7cf23",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "ground cumin"
       },
@@ -48140,7 +48140,7 @@
       },
       {
         "id": "i7_e5405",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "white pepper"
       }
@@ -48199,19 +48199,19 @@
       },
       {
         "id": "i2_0d1b5",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "white pepper"
       },
       {
         "id": "i3_d61c3",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground nutmeg"
       },
       {
         "id": "i4_765b0",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground mace"
       },
@@ -48842,7 +48842,7 @@
       },
       {
         "id": "i4_4972a",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground nutmeg"
       },
@@ -49396,7 +49396,7 @@
       },
       {
         "id": "i6_377ce",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground nutmeg"
       },
@@ -49466,7 +49466,7 @@
       },
       {
         "id": "i3_a3ac5",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "white pepper"
       },
@@ -49478,7 +49478,7 @@
       },
       {
         "id": "i5_8e98b",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground mace"
       },
@@ -49560,7 +49560,7 @@
       },
       {
         "id": "i4_85867",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground nutmeg"
       },
@@ -49748,13 +49748,13 @@
       },
       {
         "id": "i6_466c4",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "white pepper"
       },
       {
         "id": "i7_3eee1",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground nutmeg"
       }
@@ -49843,7 +49843,7 @@
       },
       {
         "id": "i7_767d9",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground nutmeg"
       }
@@ -50118,7 +50118,7 @@
       },
       {
         "id": "i7_cabc6",
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "tsp",
         "name": "ground nutmeg"
       }
@@ -50917,7 +50917,7 @@
       },
       {
         "id": "i6_3ecfd",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "ground cloves"
       },
@@ -51186,7 +51186,7 @@
       },
       {
         "id": "i6_10253",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "black pepper"
       }
@@ -51456,7 +51456,7 @@
       },
       {
         "id": "i7_55322",
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "tsp",
         "name": "black pepper"
       }
@@ -63226,7 +63226,7 @@
         "name": "garlic, sliced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "basil leaves"
       },
@@ -63392,7 +63392,7 @@
         "name": "garlic"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "extra virgin olive oil"
       },
@@ -63476,7 +63476,7 @@
         "name": "vegetable stock, hot"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "dry white wine"
       },
@@ -63987,7 +63987,7 @@
         "name": "celery, sliced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "taggiasca olives"
       },
@@ -64083,12 +64083,12 @@
         "name": "green onion, sliced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "soy sauce"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "mirin"
       },
@@ -64843,7 +64843,7 @@
         "name": "sugar"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "potato starch for dusting"
       },
@@ -64925,7 +64925,7 @@
         "name": "poblano peppers"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "pepitas, toasted"
       },
@@ -65086,7 +65086,7 @@
         "name": "tomatoes"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "medium",
         "name": "onion"
       },
@@ -65111,7 +65111,7 @@
         "name": "chipotle in adobo"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "crema"
       }
@@ -65197,7 +65197,7 @@
         "name": "queso fresco"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "crema"
       }
@@ -65336,7 +65336,7 @@
         "name": "white fish fillets, diced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "lime juice"
       },
@@ -65453,7 +65453,7 @@
         "name": "anise seed"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "milk, to serve"
       }
@@ -65524,7 +65524,7 @@
         "name": "Mexican crema"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "milk"
       },
@@ -65604,7 +65604,7 @@
         "name": "Mexican chocolate, chopped"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "masa harina"
       },
@@ -65680,12 +65680,12 @@
         "name": "corn, shucked"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "mayonnaise"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "cotija cheese, crumbled"
       },
@@ -66435,7 +66435,7 @@
         "name": "firm tofu, cubed"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "cornstarch"
       },
@@ -66632,7 +66632,7 @@
         "name": "saffron"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "warm milk"
       },
@@ -66697,12 +66697,12 @@
         "name": "toor dal"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "moong dal"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "chana dal"
       },
@@ -66779,7 +66779,7 @@
         "name": "chicken thighs"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "yogurt"
       },
@@ -67125,7 +67125,7 @@
         "name": "tomato puree"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "heavy cream"
       },
@@ -67546,12 +67546,12 @@
         "name": "whole packer brisket"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "kosher salt"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "coarse black pepper"
       },
@@ -67638,7 +67638,7 @@
         "name": "heavy cream"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "dry sherry"
       },
@@ -67803,17 +67803,17 @@
         "name": "chicken thighs, cubed"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "bourbon"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "soy sauce"
       },
       {
-        "amount": "1/3",
+        "amount": "1.3",
         "unit": "cup",
         "name": "brown sugar"
       },
@@ -68066,7 +68066,7 @@
         "name": "warm milk"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "sugar"
       },
@@ -68150,7 +68150,7 @@
         "name": "cabbage, shredded"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "sour cream"
       },
@@ -68315,7 +68315,7 @@
         "name": "coconut cream"
       },
       {
-        "amount": "1/3",
+        "amount": "1.3",
         "unit": "cup",
         "name": "sugar"
       },
@@ -68676,12 +68676,12 @@
         "name": "shallot, sliced"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "mint leaves"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "cilantro leaves"
       }
@@ -68761,7 +68761,7 @@
         "name": "banana leaves"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "black beans, cooked"
       },
@@ -68992,12 +68992,12 @@
         "name": "red rubies water chestnut"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "jackfruit, sliced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "palm seeds"
       },
@@ -69007,7 +69007,7 @@
         "name": "coconut milk"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "sugar syrup"
       },
@@ -69017,7 +69017,7 @@
         "name": "crushed ice"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "green jelly"
       },
@@ -69181,7 +69181,7 @@
         "name": "milk"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "olive oil"
       },
@@ -69353,7 +69353,7 @@
         "name": "olive oil"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "mint leaves"
       },
@@ -69513,7 +69513,7 @@
         "name": "onions, thinly sliced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "olive oil"
       },
@@ -69619,7 +69619,7 @@
         "name": "lemon, juiced"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "olive oil"
       }
@@ -69849,7 +69849,7 @@
         "name": "coarse bulgur"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "walnuts, chopped"
       },
@@ -69869,7 +69869,7 @@
         "name": "lemon, juiced"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "olive oil"
       },
@@ -69879,7 +69879,7 @@
         "name": "cumin"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "parsley, chopped"
       }
@@ -69941,7 +69941,7 @@
         "name": "labneh"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "walnuts, chopped"
       },
@@ -70466,12 +70466,12 @@
         "name": "mustard oil"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "each",
         "name": "Korean pear, sliced"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "each",
         "name": "cucumber, julienned"
       },
@@ -70544,7 +70544,7 @@
         "name": "potatoes, chunked"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "soy sauce"
       },
@@ -70619,7 +70619,7 @@
         "name": "cutlassfish, cut"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "each",
         "name": "daikon radish, sliced"
       },
@@ -70983,7 +70983,7 @@
         "name": "garlic"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "olive oil"
       },
@@ -71059,7 +71059,7 @@
         "name": "olive oil"
       },
       {
-        "amount": "1/2",
+        "amount": "1.2",
         "unit": "cup",
         "name": "warm milk"
       },
@@ -71301,7 +71301,7 @@
         "name": "mixed greens"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "walnuts"
       },
@@ -71386,7 +71386,7 @@
         "name": "duck fat"
       },
       {
-        "amount": "1/4",
+        "amount": "1.4",
         "unit": "cup",
         "name": "coarse salt"
       },
@@ -82406,49 +82406,49 @@
     "ingredients": [
       {
         "id": "i_343a7",
-        "amount": 2,
+        "amount": "2",
         "unit": "cups",
         "name": "short grain rice"
       },
       {
         "id": "i_04835",
-        "amount": 200,
+        "amount": "200",
         "unit": "g",
         "name": "ground beef"
       },
       {
         "id": "i_9e20d",
-        "amount": 100,
+        "amount": "100",
         "unit": "g",
         "name": "spinach"
       },
       {
         "id": "i_0211b",
-        "amount": 100,
+        "amount": "100",
         "unit": "g",
         "name": "bean sprouts"
       },
       {
         "id": "i_0cd46",
-        "amount": 2,
+        "amount": "2",
         "unit": "medium",
         "name": "carrots"
       },
       {
         "id": "i_86367",
-        "amount": 3,
+        "amount": "3",
         "unit": "tbsp",
         "name": "gochujang"
       },
       {
         "id": "i_e1e88",
-        "amount": 2,
+        "amount": "2",
         "unit": "tbsp",
         "name": "sesame oil"
       },
       {
         "id": "i_84046",
-        "amount": 2,
+        "amount": "2",
         "unit": "each",
         "name": "fried egg"
       }
@@ -82492,43 +82492,43 @@
     "ingredients": [
       {
         "id": "i_b20d9",
-        "amount": 300,
+        "amount": "300",
         "unit": "g",
         "name": "pork belly"
       },
       {
         "id": "i_b5338",
-        "amount": 1,
+        "amount": "1",
         "unit": "cup",
         "name": "holy basil"
       },
       {
         "id": "i_a9a89",
-        "amount": 5,
+        "amount": "5",
         "unit": "cloves",
         "name": "garlic"
       },
       {
         "id": "i_9d98c",
-        "amount": 4,
+        "amount": "4",
         "unit": "each",
         "name": "thai chilis"
       },
       {
         "id": "i_568d0",
-        "amount": 2,
+        "amount": "2",
         "unit": "tbsp",
         "name": "oyster sauce"
       },
       {
         "id": "i_60bda",
-        "amount": 1,
+        "amount": "1",
         "unit": "tbsp",
         "name": "fish sauce"
       },
       {
         "id": "i_6efb2",
-        "amount": 1,
+        "amount": "1",
         "unit": "tsp",
         "name": "sugar"
       }
@@ -82572,43 +82572,43 @@
     "ingredients": [
       {
         "id": "i_c1c63",
-        "amount": 2,
+        "amount": "2",
         "unit": "large",
         "name": "tlayuda tortilla"
       },
       {
         "id": "i_1e227",
-        "amount": 1,
+        "amount": "1",
         "unit": "cup",
         "name": "black beans"
       },
       {
         "id": "i_0a2d9",
-        "amount": 200,
+        "amount": "200",
         "unit": "g",
         "name": "tasajo beef"
       },
       {
         "id": "i_4b41c",
-        "amount": 150,
+        "amount": "150",
         "unit": "g",
         "name": "oaxacan cheese"
       },
       {
         "id": "i_52f0c",
-        "amount": 1,
+        "amount": "1",
         "unit": "each",
         "name": "avocado"
       },
       {
         "id": "i_c5179",
-        "amount": 2,
+        "amount": "2",
         "unit": "medium",
         "name": "tomato"
       },
       {
         "id": "i_6c11b",
-        "amount": 0.5,
+        "amount": "0.5",
         "unit": "cup",
         "name": "cilantro"
       }

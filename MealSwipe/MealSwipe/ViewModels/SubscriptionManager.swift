@@ -24,7 +24,7 @@ final class SubscriptionManager {
     var dailySwipeCount: Int = 0
     private let swipeCountKey = "dailySwipeCount"
     private let swipeDateKey = "swipeCountDate"
-    static let freeSwipeLimit = 10
+    static let freeSwipeLimit = 20
 
     init() {
         loadSwipeCount()
