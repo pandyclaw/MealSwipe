@@ -5,16 +5,50 @@ struct SearchView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var searchText = ""
     @State private var selectedRecipe: Recipe?
+    @State private var selectedDietaryTag: String? = nil
     @FocusState private var isSearchFocused: Bool
 
+    private let dietaryTags = ["vegan","vegetarian","gluten-free","dairy-free","nut-free","egg-free","halal","low-carb"]
+
     private var filteredRecipes: [Recipe] {
-        guard !searchText.isEmpty else { return [] }
+        var pool = store.allRecipes
+        if let tag = selectedDietaryTag {
+            pool = pool.filter { $0.dietaryTags.contains(tag) }
+        }
+        if searchText.isEmpty {
+            return selectedDietaryTag == nil ? [] : pool
+        }
         let query = searchText.lowercased()
-        return store.allRecipes.filter { recipe in
+        return pool.filter { recipe in
             recipe.name.lowercased().contains(query) ||
             recipe.cuisine.lowercased().contains(query) ||
             recipe.tags.contains(where: { $0.lowercased().contains(query) }) ||
             recipe.ingredients.contains(where: { $0.name.lowercased().contains(query) })
+        }
+    }
+
+    private var dietaryFilterBar: some View {
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 8) {
+                ForEach(dietaryTags, id: \.self) { tag in
+                    let isSelected = selectedDietaryTag == tag
+                    Button {
+                        Haptics.light()
+                        withAnimation(.spring(response: 0.3)) {
+                            selectedDietaryTag = isSelected ? nil : tag
+                        }
+                    } label: {
+                        Text(tag)
+                            .font(.system(size: 12, weight: .semibold))
+                            .padding(.horizontal, 12)
+                            .padding(.vertical, 6)
+                            .background(Capsule().fill(isSelected ? Color(hex: 0xFF6B35) : Color(hex: 0x2A2A2A)))
+                            .foregroundStyle(isSelected ? .white : Color(hex: 0xAAAAAA))
+                    }
+                }
+            }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 8)
         }
     }
 
@@ -23,7 +57,9 @@ struct SearchView: View {
             ZStack {
                 Color(hex: 0x0F0F0F).ignoresSafeArea()
 
-                if searchText.isEmpty {
+                VStack(spacing: 0) {
+                    dietaryFilterBar
+                if searchText.isEmpty && selectedDietaryTag == nil {
                     VStack(spacing: 16) {
                         Image(systemName: "magnifyingglass")
                             .font(.system(size: 48))
@@ -99,6 +135,7 @@ struct SearchView: View {
                     }
                     .listStyle(.plain)
                     .scrollContentBackground(.hidden)
+                }
                 }
             }
             .searchable(text: $searchText, prompt: "Search recipes, cuisines, ingredients...")

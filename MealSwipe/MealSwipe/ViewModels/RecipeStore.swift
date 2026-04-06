@@ -71,7 +71,16 @@ final class RecipeStore {
         if prefDairyFree { pool = pool.filter { $0.dietaryTags.contains("dairy-free") || $0.dietaryTags.contains("vegan") } }
         // Fallback: if filters too narrow, use all recipes
         if pool.isEmpty { pool = allRecipes }
-        currentFeedRecipes = pool.shuffled()
+        var shuffled = pool.shuffled()
+        // Soft-prioritize recipes matching onboarding "dietaryPreferences"
+        let prefs = UserDefaults.standard.stringArray(forKey: "dietaryPreferences") ?? []
+        if !prefs.isEmpty {
+            let prefSet = Set(prefs)
+            let matching = shuffled.filter { !prefSet.isDisjoint(with: $0.dietaryTags) }
+            let rest = shuffled.filter { prefSet.isDisjoint(with: $0.dietaryTags) }
+            shuffled = matching + rest
+        }
+        currentFeedRecipes = shuffled
         currentIndex = 0
     }
 

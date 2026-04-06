@@ -3,6 +3,8 @@ import SwiftUI
 struct OnboardingView: View {
     @AppStorage("hasCompletedOnboarding") private var hasCompletedOnboarding = false
     @State private var currentPage = 0
+    @State private var selectedDietary: Set<String> = Set(UserDefaults.standard.stringArray(forKey: "dietaryPreferences") ?? [])
+    private let dietaryOptions = ["vegan","vegetarian","gluten-free","dairy-free","nut-free","egg-free","halal","low-carb"]
 
     var body: some View {
         ZStack {
@@ -72,7 +74,45 @@ struct OnboardingView: View {
                 }
                 .tag(1)
 
-                // Page 3: Ready
+                // Page 3: Dietary prefs
+                VStack(spacing: 20) {
+                    Spacer()
+                    Text("Any dietary preferences?")
+                        .font(.system(size: 26, weight: .bold))
+                        .foregroundStyle(.white)
+                        .multilineTextAlignment(.center)
+                        .padding(.horizontal)
+                    Text("We'll prioritize matching recipes")
+                        .font(.system(size: 14))
+                        .foregroundStyle(Color(hex: 0x888888))
+
+                    let cols = [GridItem(.flexible()), GridItem(.flexible())]
+                    LazyVGrid(columns: cols, spacing: 12) {
+                        ForEach(dietaryOptions, id: \.self) { tag in
+                            let isOn = selectedDietary.contains(tag)
+                            Button {
+                                Haptics.light()
+                                if isOn { selectedDietary.remove(tag) } else { selectedDietary.insert(tag) }
+                                UserDefaults.standard.set(Array(selectedDietary), forKey: "dietaryPreferences")
+                            } label: {
+                                Text(tag)
+                                    .font(.system(size: 15, weight: .semibold))
+                                    .frame(maxWidth: .infinity)
+                                    .padding(.vertical, 14)
+                                    .background(isOn ? Color(hex: 0xFF6B35) : Color(hex: 0x1A1A1A))
+                                    .foregroundStyle(isOn ? .white : Color(hex: 0xCCCCCC))
+                                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                            }
+                        }
+                    }
+                    .padding(.horizontal, 24)
+
+                    Spacer()
+                    nextButton
+                }
+                .tag(2)
+
+                // Page 4: Ready
                 VStack(spacing: 24) {
                     Spacer()
                     Image(systemName: "hand.thumbsup.fill")
@@ -109,7 +149,7 @@ struct OnboardingView: View {
                     .padding(.horizontal, 24)
                     .padding(.bottom, 40)
                 }
-                .tag(2)
+                .tag(3)
             }
             .tabViewStyle(.page(indexDisplayMode: .always))
         }
