@@ -123,7 +123,39 @@ struct Recipe: Codable, Identifiable {
     let isNew: Bool
     let description: String
     let rating: Double
+    let ratingCount: Int
     let dietaryTags: [String]
+
+    private enum CodingKeys: String, CodingKey {
+        case id, name, cuisine, moodCategory, prepTime, cookTime, difficulty, calories, servings,
+             ingredients, steps, tags, imageName, unsplashQuery, nutrition, trending, isNew,
+             description, rating, ratingCount, dietaryTags
+    }
+
+    init(from decoder: Decoder) throws {
+        let c = try decoder.container(keyedBy: CodingKeys.self)
+        id = try c.decode(String.self, forKey: .id)
+        name = try c.decode(String.self, forKey: .name)
+        cuisine = try c.decode(String.self, forKey: .cuisine)
+        moodCategory = try c.decode(MoodCategory.self, forKey: .moodCategory)
+        prepTime = try c.decode(Int.self, forKey: .prepTime)
+        cookTime = try c.decode(Int.self, forKey: .cookTime)
+        difficulty = try c.decode(Int.self, forKey: .difficulty)
+        calories = try c.decode(Int.self, forKey: .calories)
+        servings = try c.decode(Int.self, forKey: .servings)
+        ingredients = try c.decode([Ingredient].self, forKey: .ingredients)
+        steps = try c.decode([String].self, forKey: .steps)
+        tags = try c.decode([String].self, forKey: .tags)
+        imageName = try c.decode(String.self, forKey: .imageName)
+        unsplashQuery = try c.decode(String.self, forKey: .unsplashQuery)
+        nutrition = try c.decode(Nutrition.self, forKey: .nutrition)
+        trending = try c.decode(Bool.self, forKey: .trending)
+        isNew = try c.decode(Bool.self, forKey: .isNew)
+        description = try c.decode(String.self, forKey: .description)
+        rating = try c.decode(Double.self, forKey: .rating)
+        ratingCount = (try? c.decode(Int.self, forKey: .ratingCount)) ?? 0
+        dietaryTags = (try? c.decode([String].self, forKey: .dietaryTags)) ?? []
+    }
 
     var totalTime: Int { prepTime + cookTime }
 

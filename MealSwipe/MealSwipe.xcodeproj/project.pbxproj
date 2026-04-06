@@ -19,8 +19,8 @@
 		A10011 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20011; };
 		A10012 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20012; };
 		A10013 /* CardStackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20013; };
-		A10015 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20015; };
-		A10016 /* UnsplashImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20016; };
+		A10016 /* RecipeImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20016; };
+		A10028 /* PreferenceEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20028; };
 		A10017 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20017; };
 		A10018 /* MealPrepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20018; };
 		A10019 /* GroceryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20019; };
@@ -47,8 +47,8 @@
 		A20011 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A20012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A20013 /* CardStackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CardStackView.swift; sourceTree = "<group>"; };
-		A20015 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
-		A20016 /* UnsplashImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UnsplashImageView.swift; sourceTree = "<group>"; };
+		A20016 /* RecipeImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeImageView.swift; sourceTree = "<group>"; };
+		A20028 /* PreferenceEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferenceEngine.swift; sourceTree = "<group>"; };
 		A20017 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		A20018 /* MealPrepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MealPrepView.swift; sourceTree = "<group>"; };
 		A20019 /* GroceryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryListView.swift; sourceTree = "<group>"; };
@@ -87,7 +87,6 @@
 			children = (
 				A20001 /* MealSwipeApp.swift */,
 				A20012 /* ContentView.swift */,
-				A20015 /* Config.swift */,
 				A20024 /* Haptics.swift */,
 				A50004 /* Models */,
 				A50005 /* ViewModels */,
@@ -120,6 +119,7 @@
 			children = (
 				A20003 /* RecipeStore.swift */,
 				A20020 /* SubscriptionManager.swift */,
+				A20028 /* PreferenceEngine.swift */,
 			);
 			path = ViewModels;
 			sourceTree = "<group>";
@@ -133,7 +133,7 @@
 				A20008 /* CookingModeView.swift */,
 				A20009 /* RecipeCardView.swift */,
 				A20013 /* CardStackView.swift */,
-				A20016 /* UnsplashImageView.swift */,
+				A20016 /* RecipeImageView.swift */,
 				A20017 /* HomeView.swift */,
 				A20018 /* MealPrepView.swift */,
 				A20019 /* GroceryListView.swift */,
@@ -235,8 +235,8 @@
 				A10008 /* CookingModeView.swift in Sources */,
 				A10009 /* RecipeCardView.swift in Sources */,
 				A10013 /* CardStackView.swift in Sources */,
-				A10015 /* Config.swift in Sources */,
-				A10016 /* UnsplashImageView.swift in Sources */,
+				A10016 /* RecipeImageView.swift in Sources */,
+				A10028 /* PreferenceEngine.swift in Sources */,
 				A10017 /* HomeView.swift in Sources */,
 				A10018 /* MealPrepView.swift in Sources */,
 				A10019 /* GroceryListView.swift in Sources */,

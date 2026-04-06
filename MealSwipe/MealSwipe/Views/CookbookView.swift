@@ -201,13 +201,7 @@ struct CookbookCard: View {
         VStack(alignment: .leading, spacing: 0) {
             ZStack(alignment: .topTrailing) {
                 GeometryReader { geo in
-                    UnsplashImageView(
-                        query: recipe.unsplashQuery,
-                        height: 140,
-                        width: geo.size.width,
-                        fallbackGradient: recipe.gradientForImage
-                    )
-                    .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+                    RecipeImageView(recipe: recipe, height: 140, width: geo.size.width, cornerRadius: 16)
                 }
                 .frame(height: 140)
 

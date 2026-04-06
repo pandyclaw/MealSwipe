@@ -10,6 +10,7 @@ struct SettingsView: View {
     @AppStorage("pref_glutenFree") private var glutenFree = false
     @AppStorage("pref_dairyFree") private var dairyFree = false
     @AppStorage("pref_nutFree") private var nutFree = false
+    @AppStorage("useImperialUnits") private var useImperialUnits = false
 
     @State private var showPaywall = false
     @State private var showResetRecipesAlert = false
@@ -64,6 +65,15 @@ struct SettingsView: View {
                         .listRowBackground(Color(hex: 0x1A1A1A))
                     Toggle("Nut-Free", isOn: $nutFree)
                         .listRowBackground(Color(hex: 0x1A1A1A))
+                }
+
+                Section("Measurement Units") {
+                    Picker("Units", selection: $useImperialUnits) {
+                        Text("Metric").tag(false)
+                        Text("Imperial").tag(true)
+                    }
+                    .pickerStyle(.segmented)
+                    .listRowBackground(Color(hex: 0x1A1A1A))
                 }
 
                 // App

@@ -6,6 +6,7 @@ struct SearchView: View {
     @State private var searchText = ""
     @State private var selectedRecipe: Recipe?
     @State private var selectedDietaryTag: String? = nil
+    @State private var byIngredient: Bool = false
     @FocusState private var isSearchFocused: Bool
 
     private let dietaryTags = ["vegan","vegetarian","gluten-free","dairy-free","nut-free","egg-free","halal","low-carb"]
@@ -19,12 +20,40 @@ struct SearchView: View {
             return selectedDietaryTag == nil ? [] : pool
         }
         let query = searchText.lowercased()
+        if byIngredient {
+            return pool.filter { recipe in
+                recipe.ingredients.contains(where: { $0.name.lowercased().contains(query) })
+            }
+        }
         return pool.filter { recipe in
             recipe.name.lowercased().contains(query) ||
             recipe.cuisine.lowercased().contains(query) ||
             recipe.tags.contains(where: { $0.lowercased().contains(query) }) ||
             recipe.ingredients.contains(where: { $0.name.lowercased().contains(query) })
         }
+    }
+
+    private var ingredientToggleBar: some View {
+        HStack {
+            Button {
+                Haptics.light()
+                withAnimation(.spring(response: 0.3)) { byIngredient.toggle() }
+            } label: {
+                HStack(spacing: 6) {
+                    Image(systemName: byIngredient ? "checkmark.circle.fill" : "circle")
+                        .font(.system(size: 12, weight: .bold))
+                    Text("By Ingredient")
+                        .font(.system(size: 12, weight: .semibold))
+                }
+                .padding(.horizontal, 12)
+                .padding(.vertical, 6)
+                .background(Capsule().fill(byIngredient ? Color(hex: 0xFF6B35) : Color(hex: 0x2A2A2A)))
+                .foregroundStyle(byIngredient ? .white : Color(hex: 0xAAAAAA))
+            }
+            Spacer()
+        }
+        .padding(.horizontal, 16)
+        .padding(.top, 4)
     }
 
     private var dietaryFilterBar: some View {
@@ -59,6 +88,7 @@ struct SearchView: View {
 
                 VStack(spacing: 0) {
                     dietaryFilterBar
+                    ingredientToggleBar
                 if searchText.isEmpty && selectedDietaryTag == nil {
                     VStack(spacing: 16) {
                         Image(systemName: "magnifyingglass")
@@ -87,13 +117,7 @@ struct SearchView: View {
                             selectedRecipe = recipe
                         } label: {
                             HStack(spacing: 12) {
-                                UnsplashImageView(
-                                    query: recipe.unsplashQuery,
-                                    height: 56,
-                                    fallbackGradient: recipe.gradientForImage
-                                )
-                                .frame(width: 56, height: 56)
-                                .clipShape(RoundedRectangle(cornerRadius: 10))
+                                RecipeImageView(recipe: recipe, height: 56, width: 56, cornerRadius: 10)
 
                                 VStack(alignment: .leading, spacing: 4) {
                                     Text(recipe.name)
@@ -111,6 +135,14 @@ struct SearchView: View {
                                     .foregroundStyle(Color(hex: 0x888888))
                                     .lineLimit(1)
 
+                                    if byIngredient {
+                                        Text("ingredient match")
+                                            .font(.system(size: 9, weight: .bold))
+                                            .padding(.horizontal, 6)
+                                            .padding(.vertical, 2)
+                                            .background(Capsule().fill(Color(hex: 0xFF6B35).opacity(0.2)))
+                                            .foregroundStyle(Color(hex: 0xFF6B35))
+                                    }
                                     if !recipe.tags.isEmpty {
                                         HStack(spacing: 4) {
                                             ForEach(recipe.tags.prefix(3), id: \.self) { tag in

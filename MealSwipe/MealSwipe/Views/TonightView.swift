@@ -196,12 +196,7 @@ private struct TonightCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            UnsplashImageView(
-                query: recipe.unsplashQuery,
-                height: 200,
-                fallbackGradient: recipe.gradientForImage
-            )
-            .clipShape(RoundedRectangle(cornerRadius: 16, style: .continuous))
+            RecipeImageView(recipe: recipe, height: 200, cornerRadius: 16)
 
             VStack(alignment: .leading, spacing: 10) {
                 Text(recipe.name)

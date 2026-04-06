@@ -153,13 +153,7 @@ struct MealPrepView: View {
                     selectedRecipeDetail = recipe
                 } label: {
                     HStack(spacing: 12) {
-                        UnsplashImageView(
-                            query: recipe.unsplashQuery,
-                            height: 60,
-                            fallbackGradient: recipe.gradientForImage
-                        )
-                        .frame(width: 60, height: 60)
-                        .clipShape(RoundedRectangle(cornerRadius: 10))
+                        RecipeImageView(recipe: recipe, height: 60, width: 60, cornerRadius: 10)
 
                         VStack(alignment: .leading, spacing: 4) {
                             Text(recipe.name)
@@ -339,13 +333,7 @@ struct RecipePickerSheet: View {
                     dismiss()
                 } label: {
                     HStack(spacing: 12) {
-                        UnsplashImageView(
-                            query: recipe.unsplashQuery,
-                            height: 50,
-                            fallbackGradient: recipe.gradientForImage
-                        )
-                        .frame(width: 50, height: 50)
-                        .clipShape(RoundedRectangle(cornerRadius: 8))
+                        RecipeImageView(recipe: recipe, height: 50, width: 50, cornerRadius: 8)
 
                         VStack(alignment: .leading, spacing: 2) {
                             Text(recipe.name)

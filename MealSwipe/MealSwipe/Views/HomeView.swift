@@ -285,11 +285,7 @@ struct HeroCardView: View {
     var body: some View {
         Button(action: onTap) {
             ZStack(alignment: .bottomLeading) {
-                UnsplashImageView(
-                    query: recipe.unsplashQuery,
-                    height: 220,
-                    fallbackGradient: recipe.gradientForImage
-                )
+                RecipeImageView(recipe: recipe, height: 220)
 
                 LinearGradient(
                     colors: [.clear, .black.opacity(0.8)],
@@ -347,11 +343,7 @@ struct HomeFeedCardView: View {
             VStack(alignment: .leading, spacing: 0) {
                 // Image area
                 ZStack(alignment: .topLeading) {
-                    UnsplashImageView(
-                        query: recipe.unsplashQuery,
-                        height: 130,
-                        fallbackGradient: recipe.gradientForImage
-                    )
+                    RecipeImageView(recipe: recipe, height: 130)
 
                     // Category color dot
                     Circle()

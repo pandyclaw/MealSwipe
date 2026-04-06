@@ -7,6 +7,8 @@ struct RecipeDetailView: View {
 
     @State private var checkedIngredients: Set<String> = []
     @State private var showCookingMode = false
+    @State private var showShareSheet = false
+    @AppStorage("useImperialUnits") private var useImperialUnits = false
 
     private let columns = [
         GridItem(.flexible()),
@@ -22,11 +24,7 @@ struct RecipeDetailView: View {
                 VStack(alignment: .leading, spacing: 0) {
                     // 1. Hero image
                     ZStack(alignment: .bottom) {
-                        UnsplashImageView(
-                            query: recipe.unsplashQuery,
-                            height: 280,
-                            fallbackGradient: recipe.gradientForImage
-                        )
+                        RecipeImageView(recipe: recipe, height: 280)
 
                         LinearGradient(
                             colors: [.clear, Color(hex: 0x0A0A0A)],
@@ -64,6 +62,20 @@ struct RecipeDetailView: View {
                                 .foregroundStyle(.white.opacity(0.7))
                         }
 
+                        // Rating row
+                        HStack(spacing: 6) {
+                            Image(systemName: "star.fill")
+                                .font(.caption)
+                                .foregroundStyle(.yellow)
+                            Text(String(format: "%.1f", recipe.rating))
+                                .font(.subheadline)
+                                .fontWeight(.semibold)
+                                .foregroundStyle(.white)
+                            Text("(\(recipe.ratingCount) ratings)")
+                                .font(.caption)
+                                .foregroundStyle(.white.opacity(0.55))
+                        }
+
                         // 5. Description
                         Text(recipe.description)
                             .font(.subheadline)
@@ -94,7 +106,7 @@ struct RecipeDetailView: View {
                                 HStack(alignment: .top, spacing: 8) {
                                     Text("•")
                                         .foregroundStyle(recipe.moodCategory.color)
-                                    Text("\(ingredient.amount) \(ingredient.unit) \(ingredient.name)")
+                                    Text(displayIngredient(ingredient))
                                         .font(.subheadline)
                                         .foregroundStyle(.white.opacity(0.85))
                                         .fixedSize(horizontal: false, vertical: true)
@@ -221,10 +233,61 @@ struct RecipeDetailView: View {
             .padding(.leading, 16)
             .padding(.top, 4)
         }
+        .safeAreaInset(edge: .top, alignment: .trailing) {
+            Button {
+                showShareSheet = true
+            } label: {
+                Image(systemName: "square.and.arrow.up")
+                    .font(.headline)
+                    .foregroundStyle(.white)
+                    .frame(width: 36, height: 36)
+                    .background(Circle().fill(.ultraThinMaterial))
+            }
+            .padding(.trailing, 16)
+            .padding(.top, 4)
+        }
         .fullScreenCover(isPresented: $showCookingMode) {
             CookingModeView(recipe: recipe)
         }
+        .sheet(isPresented: $showShareSheet) {
+            ShareSheet(items: [shareText])
+        }
     }
+
+    private func displayIngredient(_ ing: Ingredient) -> String {
+        guard useImperialUnits, let amt = Double(ing.amount) else {
+            return "\(ing.amount) \(ing.unit) \(ing.name)"
+        }
+        let unit = ing.unit.lowercased()
+        switch unit {
+        case "g":
+            return "\(format(amt / 28.35)) oz \(ing.name)"
+        case "ml":
+            return "\(format(amt / 29.57)) fl oz \(ing.name)"
+        case "kg":
+            return "\(format(amt * 2.205)) lbs \(ing.name)"
+        default:
+            return "\(ing.amount) \(ing.unit) \(ing.name)"
+        }
+    }
+
+    private func format(_ d: Double) -> String {
+        String(format: "%.1f", d)
+    }
+
+    private var shareText: String {
+        let ingList = recipe.ingredients.map { "- \($0.amount) \($0.unit) \($0.name)" }.joined(separator: "\n")
+        let stepList = recipe.steps.enumerated().map { "\($0.offset + 1). \($0.element)" }.joined(separator: "\n")
+        return "\(recipe.name)\n\nIngredients:\n\(ingList)\n\nInstructions:\n\(stepList)\n\nShared from MealSwipe"
+    }
+}
+
+struct ShareSheet: UIViewControllerRepresentable {
+    let items: [Any]
+    func makeUIViewController(context: Context) -> UIActivityViewController {
+        UIActivityViewController(activityItems: items, applicationActivities: nil)
+    }
+    func updateUIViewController(_ vc: UIActivityViewController, context: Context) {}
 }
 
 // MARK: - Detail Stat Cell

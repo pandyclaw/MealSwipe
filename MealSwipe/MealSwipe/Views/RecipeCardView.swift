@@ -4,15 +4,17 @@ struct RecipeCardView: View {
     let recipe: Recipe
     var isTop: Bool = false
 
+    private var matchesPreferences: Bool {
+        let prefs = UserDefaults.standard.stringArray(forKey: "dietaryPreferences") ?? []
+        guard !prefs.isEmpty else { return false }
+        let tagsLower = recipe.dietaryTags.map { $0.lowercased() }
+        return prefs.contains { tagsLower.contains($0.lowercased()) }
+    }
+
     var body: some View {
         ZStack(alignment: .bottom) {
             // Background image
-            UnsplashImageView(
-                query: recipe.unsplashQuery,
-                height: 460,
-                fallbackGradient: recipe.gradientForImage
-            )
-            .clipShape(RoundedRectangle(cornerRadius: 24))
+            RecipeImageView(recipe: recipe, height: 460, cornerRadius: 24)
 
             // Bottom gradient overlay
             VStack {
@@ -36,6 +38,24 @@ struct RecipeCardView: View {
                     Spacer()
                 }
                 Spacer()
+            }
+
+            // Preference match pill (bottom-left, above title)
+            if matchesPreferences {
+                VStack {
+                    Spacer()
+                    HStack {
+                        Text("Matches preferences")
+                            .font(.system(size: 10, weight: .bold))
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 5)
+                            .background(Capsule().fill(Color.green.opacity(0.9)))
+                            .foregroundStyle(.white)
+                            .padding(.leading, 20)
+                            .padding(.bottom, 140)
+                        Spacer()
+                    }
+                }
             }
 
             // Content
