@@ -17,6 +17,7 @@ struct HomeView: View {
                 categoryChips
                 heroBanner
                 tonightHeroCard
+                recommendedForYouSection
                 recipeSection(title: "Trending This Week", icon: "🔥", recipes: store.trendingRecipes)
                 recipeSection(title: "Ready in 30 min", icon: "⚡", recipes: store.quickRecipes)
                 recipeSection(title: "World Cuisine", icon: "🌍", recipes: store.adventurousRecipes)
@@ -202,6 +203,53 @@ struct HomeView: View {
         Timer.scheduledTimer(withTimeInterval: 5.0, repeats: true) { _ in
             withAnimation(.easeInOut(duration: 0.5)) {
                 heroIndex = (heroIndex + 1) % count
+            }
+        }
+    }
+
+    // MARK: - Recommended For You
+
+    @ViewBuilder
+    private var recommendedForYouSection: some View {
+        let engine = store.preferenceEngine
+        VStack(alignment: .leading, spacing: 12) {
+            HStack {
+                Text("✨ Recommended For You")
+                    .font(.system(size: 18, weight: .semibold))
+                    .foregroundStyle(.white)
+                    .lineLimit(1)
+                Spacer()
+            }
+            .padding(.horizontal, 16)
+
+            if engine.hasEnoughData {
+                let picks = engine.recommend(from: store.allRecipes, count: 10)
+                ScrollView(.horizontal) {
+                    HStack(spacing: 14) {
+                        ForEach(picks) { recipe in
+                            HomeFeedCardView(recipe: recipe) {
+                                selectedRecipe = recipe
+                            }
+                        }
+                    }
+                    .padding(.horizontal, 16)
+                }
+                .scrollIndicators(.hidden)
+            } else {
+                HStack(spacing: 12) {
+                    Image(systemName: "sparkles")
+                        .font(.system(size: 22))
+                        .foregroundStyle(Color(hex: 0xFF6B35))
+                    Text("Swipe more recipes to unlock personalized picks")
+                        .font(.system(size: 13))
+                        .foregroundStyle(Color(hex: 0xAAAAAA))
+                        .fixedSize(horizontal: false, vertical: true)
+                    Spacer()
+                }
+                .padding(14)
+                .background(Color(hex: 0x1A1A1A))
+                .clipShape(RoundedRectangle(cornerRadius: 14))
+                .padding(.horizontal, 16)
             }
         }
     }

@@ -196,6 +196,7 @@ struct RecipeDetailView: View {
                                                 // 11. Start Cooking button
                         Button {
                             Haptics.medium()
+                            store.preferenceEngine.recordInteraction(recipe: recipe, type: .cook)
                             showCookingMode = true
                         } label: {
                             Text("Start Cooking")
@@ -248,6 +249,9 @@ struct RecipeDetailView: View {
         }
         .fullScreenCover(isPresented: $showCookingMode) {
             CookingModeView(recipe: recipe)
+        }
+        .onAppear {
+            store.preferenceEngine.recordInteraction(recipe: recipe, type: .detail)
         }
         .sheet(isPresented: $showShareSheet) {
             ShareSheet(items: [shareText])

@@ -3,6 +3,7 @@ import SwiftUI
 
 @Observable
 final class RecipeStore {
+    @ObservationIgnored var preferenceEngine = PreferenceEngine()
     var allRecipes: [Recipe] = []
     var savedRecipeIDs: Set<String> = []
     var selectedMood: MoodCategory?
@@ -71,7 +72,13 @@ final class RecipeStore {
         if prefDairyFree { pool = pool.filter { $0.dietaryTags.contains("dairy-free") || $0.dietaryTags.contains("vegan") } }
         // Fallback: if filters too narrow, use all recipes
         if pool.isEmpty { pool = allRecipes }
-        var shuffled = pool.shuffled()
+        var shuffled: [Recipe]
+        if preferenceEngine.hasEnoughData {
+            // Sort by personalized preference score.
+            shuffled = pool.sorted { preferenceEngine.score(recipe: $0) > preferenceEngine.score(recipe: $1) }
+        } else {
+            shuffled = pool.shuffled()
+        }
         // Soft-prioritize recipes matching onboarding "dietaryPreferences"
         let prefs = UserDefaults.standard.stringArray(forKey: "dietaryPreferences") ?? []
         if !prefs.isEmpty {
@@ -97,8 +104,12 @@ final class RecipeStore {
     @discardableResult
     func saveRecipe(_ recipe: Recipe) -> Bool {
         guard canSaveRecipe || savedRecipeIDs.contains(recipe.id) else { return false }
+        let wasAlreadySaved = savedRecipeIDs.contains(recipe.id)
         savedRecipeIDs.insert(recipe.id)
         persistSavedIDs()
+        if !wasAlreadySaved {
+            preferenceEngine.recordInteraction(recipe: recipe, type: .save)
+        }
         return true
     }
 
@@ -133,8 +144,14 @@ final class RecipeStore {
     }
 
     func advanceCard(saved: Bool) {
-        if saved, currentIndex < currentFeedRecipes.count {
-            saveRecipe(currentFeedRecipes[currentIndex])
+        if currentIndex < currentFeedRecipes.count {
+            let recipe = currentFeedRecipes[currentIndex]
+            if saved {
+                saveRecipe(recipe)
+                preferenceEngine.recordInteraction(recipe: recipe, type: .rightSwipe)
+            } else {
+                preferenceEngine.recordInteraction(recipe: recipe, type: .leftSwipe)
+            }
         }
         currentIndex += 1
     }
@@ -340,6 +357,9 @@ final class RecipeStore {
         }
 
         if working.isEmpty { working = pool }
+        if preferenceEngine.hasEnoughData {
+            return preferenceEngine.recommend(from: working, count: 10)
+        }
         return Array(working.shuffled().prefix(10))
     }
 }
