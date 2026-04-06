@@ -31,6 +31,7 @@
 		A10024 /* Haptics.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20024; };
 		A10025 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20025; };
 		A10026 /* Configuration.storekit in Resources */ = {isa = PBXBuildFile; fileRef = A20026; };
+		A10027 /* TonightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20027; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -58,6 +59,7 @@
 		A20024 /* Haptics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Haptics.swift; sourceTree = "<group>"; };
 		A20025 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		A20026 /* Configuration.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = Configuration.storekit; sourceTree = "<group>"; };
+		A20027 /* TonightView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TonightView.swift; sourceTree = "<group>"; };
 		A30001 /* MealSwipe.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MealSwipe.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -139,6 +141,7 @@
 				A20022 /* SearchView.swift */,
 				A20023 /* SettingsView.swift */,
 				A20025 /* OnboardingView.swift */,
+				A20027 /* TonightView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -243,6 +246,7 @@
 				A10023 /* SettingsView.swift in Sources */,
 				A10024 /* Haptics.swift in Sources */,
 				A10025 /* OnboardingView.swift in Sources */,
+				A10027 /* TonightView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

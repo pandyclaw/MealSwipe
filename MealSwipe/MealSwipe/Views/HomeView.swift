@@ -7,6 +7,7 @@ struct HomeView: View {
     @State private var selectedRecipe: Recipe?
     @State private var showSearch = false
     @State private var showSettings = false
+    @State private var showTonight = false
 
     var body: some View {
         ScrollView(.vertical) {
@@ -15,6 +16,7 @@ struct HomeView: View {
                 searchBar
                 categoryChips
                 heroBanner
+                tonightHeroCard
                 recipeSection(title: "Trending This Week", icon: "🔥", recipes: store.trendingRecipes)
                 recipeSection(title: "Ready in 30 min", icon: "⚡", recipes: store.quickRecipes)
                 recipeSection(title: "World Cuisine", icon: "🌍", recipes: store.adventurousRecipes)
@@ -33,6 +35,49 @@ struct HomeView: View {
         .sheet(isPresented: $showSettings) {
             SettingsView()
         }
+        .fullScreenCover(isPresented: $showTonight) {
+            TonightView()
+        }
+    }
+
+    // MARK: - Tonight Hero Card
+
+    private var tonightHeroCard: some View {
+        Button {
+            Haptics.medium()
+            showTonight = true
+        } label: {
+            HStack(spacing: 14) {
+                Text("🍽️")
+                    .font(.system(size: 40))
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("What's for dinner tonight?")
+                        .font(.system(size: 17, weight: .bold))
+                        .foregroundStyle(.white)
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.8)
+                    Text("Answer 2 questions, get your pick")
+                        .font(.system(size: 13))
+                        .foregroundStyle(.white.opacity(0.9))
+                        .lineLimit(1)
+                }
+                Spacer()
+                Image(systemName: "arrow.right.circle.fill")
+                    .font(.system(size: 26))
+                    .foregroundStyle(.white)
+            }
+            .padding(16)
+            .background(
+                LinearGradient(
+                    colors: [Color(hex: 0xFF6B35), Color(hex: 0xFFAA00)],
+                    startPoint: .topLeading,
+                    endPoint: .bottomTrailing
+                )
+            )
+            .clipShape(RoundedRectangle(cornerRadius: 16))
+            .padding(.horizontal, 16)
+        }
+        .buttonStyle(.plain)
     }
 
     // MARK: - Header

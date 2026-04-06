@@ -7,6 +7,7 @@ struct RecipeFeedView: View {
     @State private var selectedCuisine: String? = nil
     @State private var showDetail = false
     @State private var showPaywall = false
+    @State private var showTonight = false
 
     var body: some View {
         ZStack {
@@ -29,6 +30,39 @@ struct RecipeFeedView: View {
                             .background(Color(hex: 0xFF6B35).opacity(0.15))
                             .clipShape(Capsule())
                     }
+                }
+                .padding(.horizontal)
+
+                // Tonight Mode banner
+                Button {
+                    Haptics.medium()
+                    showTonight = true
+                } label: {
+                    HStack(spacing: 12) {
+                        Text("🍽️")
+                            .font(.system(size: 28))
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text("Deciding what to eat tonight?")
+                                .font(.system(size: 15, weight: .bold))
+                                .foregroundStyle(.white)
+                            Text("Let me help →")
+                                .font(.system(size: 13, weight: .semibold))
+                                .foregroundStyle(.white.opacity(0.9))
+                        }
+                        Spacer()
+                        Image(systemName: "chevron.right")
+                            .font(.system(size: 14, weight: .bold))
+                            .foregroundStyle(.white.opacity(0.9))
+                    }
+                    .padding(14)
+                    .background(
+                        LinearGradient(
+                            colors: [Color(hex: 0xFF6B35), Color(hex: 0xFFAA00)],
+                            startPoint: .leading,
+                            endPoint: .trailing
+                        )
+                    )
+                    .clipShape(RoundedRectangle(cornerRadius: 14))
                 }
                 .padding(.horizontal)
 
@@ -94,6 +128,9 @@ struct RecipeFeedView: View {
                             if !subscriptions.canSwipe {
                                 showPaywall = true
                             }
+                        },
+                        onSaveBlocked: {
+                            showPaywall = true
                         }
                     )
                     .padding(.horizontal)
@@ -111,6 +148,10 @@ struct RecipeFeedView: View {
 
                         CircleButton(icon: "heart.fill", color: .green) {
                             Haptics.medium()
+                            if !store.canSaveRecipe {
+                                showPaywall = true
+                                return
+                            }
                             store.advanceCard(saved: true)
                             subscriptions.recordSwipe()
                             if !subscriptions.canSwipe {
@@ -175,7 +216,16 @@ struct RecipeFeedView: View {
             }
         }
         .navigationBarHidden(true)
-        .onAppear { store.ensureCardsLoaded() }
+        .onAppear {
+            store.ensureCardsLoaded()
+            store.isPremium = subscriptions.currentTier >= .plus
+        }
+        .onChange(of: subscriptions.currentTier) { _, newTier in
+            store.isPremium = newTier >= .plus
+        }
+        .fullScreenCover(isPresented: $showTonight) {
+            TonightView()
+        }
         .fullScreenCover(isPresented: $showDetail) {
             if let recipe = selectedRecipe {
                 RecipeDetailView(recipe: recipe)
